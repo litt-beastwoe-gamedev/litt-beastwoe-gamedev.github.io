@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beastwoe Games</title>
+<meta name="description" content="Beastwoe Games is an independent UK game studio. Our first game is Nexus Rush, a roguelike tower defense game for Android and iPhone.">
+<link rel="icon" href="nexus-rush-icon.png">
+<style>
+  :root { --bg:#0d1020; --panel:#161a30; --text:#e8eaf6; --muted:#a3a8c3; --accent:#ffb347; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
+  main { max-width:760px; margin:0 auto; padding:48px 20px 64px; }
+  h1 { font-size:2.2rem; margin:0 0 4px; letter-spacing:.02em; }
+  h2 { font-size:1.5rem; margin:0 0 8px; }
+  h3 { font-size:1.05rem; margin:24px 0 6px; color:var(--accent); }
+  p, li { color:var(--text); }
+  .lede { color:var(--muted); margin:0 0 40px; }
+  .game { background:var(--panel); border-radius:16px; padding:24px; display:grid; grid-template-columns:120px 1fr; gap:20px; align-items:start; }
+  .game img { width:120px; height:120px; border-radius:24px; }
+  @media (max-width:520px) { .game { grid-template-columns:1fr; } }
+  ul { padding-left:20px; }
+  a { color:var(--accent); }
+  footer { margin-top:48px; color:var(--muted); font-size:.9rem; border-top:1px solid #2a2f4d; padding-top:20px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Beastwoe Games</h1>
+  <p class="lede">An independent game studio in the United Kingdom, making mobile games.</p>
+
+  <section class="game" id="nexus-rush">
+    <img src="nexus-rush-icon.png" alt="Nexus Rush app icon">
+    <div>
+      <h2>Nexus Rush</h2>
+      <p>A roguelike tower defense game about one tower, a lot of enemies and the slightly alarming things you can bolt onto it. Your Nexus sits in the middle of the screen and fires on its own. Your job is the build: pick cards, collect relics and turn a modest space turret into something that probably breaks a few safety regulations.</p>
+      <h3>How a run works</h3>
+      <ul>
+        <li>Your tower auto-fires at waves of enemies coming in from every side.</li>
+        <li>After each fight, choose a card from your equipped decks. Take one you already hold and it levels up.</li>
+        <li>Pick your route at every depth: battles, elites, mystery events, rest sites and treasure rooms.</li>
+        <li>Face a boss every ten depths, then unlock the next ascension.</li>
+      </ul>
+      <p>Free to play on Android and iPhone, with optional rewarded ads and in-app purchases. <a href="https://play.google.com/store/apps/details?id=com.BeastwoeGames.NexusRush">Get it on Google Play</a>. Coming soon to the App Store.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Beastwoe Games Ltd, United Kingdom &middot; Contact: <a href="mailto:beastwoe@beastwoegames.com">beastwoe@beastwoegames.com</a></p>
+    <p><a href="https://litt-beastwoe-gamedev.github.io/beastwoegames-privacy/">Privacy policy</a> &middot; <a href="delete-account.html">Delete your Nexus Rush account</a></p>
+  </footer>
+</main>
+</body>
+</html>
